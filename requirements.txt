@@ -1,0 +1,7 @@
+numpy
+Pillow
+reportlab
+tqdm
+streamlit
+python-docx
+beautifulsoup4
